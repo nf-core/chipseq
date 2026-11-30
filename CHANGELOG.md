@@ -5,6 +5,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## v2.2.0dev - [unreleased<!-- TODO nf-core: replace with date on release -->]
 
+### Credits
+
+Special thanks to the following for their contributions to the release:
+
+[Leon Hafner](https://github.com/LeonHafner)
+[Edmund Miller](https://github.com/edmundmiller)
+[Felix Krueger](https://github.com/FelixKrueger)
+[Jonathan Manning](https://github.com/pinin4fjords)
+[Ben Sherman](https://github.com/bentsherman)
+[Kevin Brockers](https://github.com/Kevin-Brockers)
+
+Thank you to everyone else that has contributed by reporting bugs, enhancements or in any other way, shape or form.
+
 ### Enhancements & fixes
 
 - [[#428](https://github.com/nf-core/chipseq/issues/428)] - Bump MultiQC version to `1.25.1`.
@@ -27,11 +40,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [[#479](https://github.com/nf-core/chipseq/issues/479)] - Changed the usage documentation for antibodies to be
   required for IP samples. Since a ChIP IP sample will always have an antibody, it should be specified to distinguish
   the sample from input/controls.
-- [[PR #514](https://github.com/nf-core/chipseq/pull/514)] - Updated pipeline template to [nf-core/tools
-  4.0.2](https://github.com/nf-core/tools/releases/tag/4.0.2).
-- [[#519] (https://github.com/nf-core/chipseq/issues/519)] - Changed merged libraries suffix to `.mLb.`.
-- [[#456] (https://github.com/nf-core/chipseq/issues/456)] - Use `--skip_preseq` by default.
-- [[#526] (https://github.com/nf-core/chipseq/issues/526)] - Bump Samtools version to 1.24.
+- [[PR #514](https://github.com/nf-core/chipseq/pull/514)] - Updated pipeline template to [nf-core/tools4.0.2](https://github.com/nf-core/tools/releases/tag/4.0.2).
+- [[#519](https://github.com/nf-core/chipseq/issues/519)] - Changed merged libraries suffix to `.mLb.`.
+- [[#456](https://github.com/nf-core/chipseq/issues/456)] - Use `--skip_preseq` by default.
+- [[#526](https://github.com/nf-core/chipseq/issues/526)] - Bump Samtools version to 1.24.
 - [[PR #530](https://github.com/nf-core/chipseq/pull/530)] - Update `hommer/annotatepeaks` to topic channels.
 - [[#531] (https://github.com/nf-core/chipseq/issues/531)] - Changed chromap decompression - untarfiles (deprecated) to untar modules.
 - [[PR #533](https://github.com/nf-core/chipseq/pull/533)] - Update `khmers/uniquekmers` to topic channels.
