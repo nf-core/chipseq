@@ -312,7 +312,6 @@
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-idxstats-mapped-reads-plot_Observed_over_Expected_Counts-log.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-idxstats-mapped-reads-plot_Raw_Counts-1-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-idxstats-mapped-reads-plot_Raw_Counts-1-log.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/samtools-idxstats-mapped-reads-plot_Raw_Counts-2-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-idxstats-mapped-reads-plot_Raw_Counts-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-idxstats-mapped-reads-plot_Raw_Counts-log.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-stats-dp.pdf",
@@ -414,7 +413,6 @@
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-idxstats-mapped-reads-plot_Observed_over_Expected_Counts-1-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-idxstats-mapped-reads-plot_Observed_over_Expected_Counts-1-log.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-idxstats-mapped-reads-plot_Observed_over_Expected_Counts-2-cnt.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/samtools-idxstats-mapped-reads-plot_Observed_over_Expected_Counts-2-log.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-idxstats-mapped-reads-plot_Observed_over_Expected_Counts-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-idxstats-mapped-reads-plot_Observed_over_Expected_Counts-log.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-idxstats-mapped-reads-plot_Raw_Counts-1-cnt.svg",
@@ -895,7 +893,7 @@
                 "SPT5_T15_REP2.mLb.clN.sorted.bam.idxstats:md5,aa2db2bcb3aa876cfbfe24b49d98aabd"
             ]
         ],
-        "timestamp": "2026-12-01T13:37:39.138235",
+        "timestamp": "2026-12-02T00:02:34.576269",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
@@ -905,10 +903,10 @@
         "content": [
             20
         ],
-        "timestamp": "2026-07-24T10:14:50.096693",
+        "timestamp": "2026-12-02T00:03:40.601885",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.0"
+            "nextflow": "26.04.6"
         }
     }
 }

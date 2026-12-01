@@ -555,13 +555,9 @@
                 "multiqc/broad_peak/multiqc_plots/pdf/picard-1_alignment_summary_Aligned_Bases-pct.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard-1_alignment_summary_Aligned_Reads-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard-1_alignment_summary_Aligned_Reads-pct.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/picard-1_insert_size_Counts.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/picard-1_insert_size_Percentages.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Adenine.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Cytosine.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Guanine.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Thymine.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Undetermined.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_deduplication-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_deduplication-pct.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-flagstat-pct-table.pdf",
@@ -622,12 +618,9 @@
                 "multiqc/broad_peak/multiqc_plots/png/picard-1_alignment_summary_Aligned_Bases-pct.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard-1_alignment_summary_Aligned_Reads-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard-1_alignment_summary_Aligned_Reads-pct.png",
-                "multiqc/broad_peak/multiqc_plots/png/picard-1_insert_size_Counts.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Adenine.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Cytosine.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Guanine.png",
-                "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Thymine.png",
-                "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Undetermined.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_deduplication-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_deduplication-pct.png",
                 "multiqc/broad_peak/multiqc_plots/png/samtools-flagstat-pct-table.png",
@@ -688,12 +681,8 @@
                 "multiqc/broad_peak/multiqc_plots/svg/picard-1_alignment_summary_Aligned_Bases-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard-1_alignment_summary_Aligned_Reads-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard-1_alignment_summary_Aligned_Reads-pct.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/picard-1_insert_size_Counts.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Adenine.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Cytosine.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Guanine.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Thymine.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Undetermined.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_deduplication-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_deduplication-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-flagstat-pct-table.svg",
@@ -903,7 +892,7 @@
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-12-01T12:15:19.354336",
+        "timestamp": "2026-12-01T22:37:28.71555",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
@@ -913,10 +902,10 @@
         "content": [
             20
         ],
-        "timestamp": "2026-07-24T09:14:19.141863",
+        "timestamp": "2026-12-01T22:38:31.72418",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.0"
+            "nextflow": "26.04.6"
         }
     }
 }

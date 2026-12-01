@@ -519,8 +519,6 @@
                 "multiqc/broad_peak/multiqc_plots/pdf/picard-1_alignment_summary_Aligned_Bases-pct.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard-1_alignment_summary_Aligned_Reads-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard-1_alignment_summary_Aligned_Reads-pct.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/picard-1_insert_size_Counts.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/picard-1_insert_size_Percentages.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Adenine.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Cytosine.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/picard_base_distribution_by_cycle__Guanine.pdf",
@@ -570,7 +568,6 @@
                 "multiqc/broad_peak/multiqc_plots/png/picard-1_alignment_summary_Aligned_Bases-pct.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard-1_alignment_summary_Aligned_Reads-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard-1_alignment_summary_Aligned_Reads-pct.png",
-                "multiqc/broad_peak/multiqc_plots/png/picard-1_insert_size_Counts.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Adenine.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Cytosine.png",
                 "multiqc/broad_peak/multiqc_plots/png/picard_base_distribution_by_cycle__Guanine.png",
@@ -620,13 +617,10 @@
                 "multiqc/broad_peak/multiqc_plots/svg/picard-1_alignment_summary_Aligned_Bases-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard-1_alignment_summary_Aligned_Reads-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard-1_alignment_summary_Aligned_Reads-pct.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/picard-1_insert_size_Counts.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/picard-1_insert_size_Percentages.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Adenine.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Cytosine.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Guanine.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Thymine.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/picard_base_distribution_by_cycle__Undetermined.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_deduplication-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/picard_deduplication-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-flagstat-pct-table.svg",
@@ -781,7 +775,7 @@
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-12-01T13:14:27.804235",
+        "timestamp": "2026-12-01T23:41:11.555695",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
@@ -791,10 +785,10 @@
         "content": [
             190
         ],
-        "timestamp": "2026-07-24T10:02:44.695311",
+        "timestamp": "2026-12-01T23:48:06.916573",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.0"
+            "nextflow": "26.04.6"
         }
     }
 }
