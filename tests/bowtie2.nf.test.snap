@@ -125,7 +125,7 @@
                     "ucsc": 482
                 },
                 "Workflow": {
-                    "nf-core/chipseq": "v2.2.0dev"
+                    "nf-core/chipseq": "v2.2.0"
                 }
             },
             [
@@ -956,20 +956,20 @@
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-11-11T23:03:07.451935",
+        "timestamp": "2026-12-03T19:42:23.436311887",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "25.10.4"
         }
     },
     "bowtie2 with stub": {
         "content": [
             20
         ],
-        "timestamp": "2026-07-24T09:14:19.141863",
+        "timestamp": "2026-12-02T23:40:35.958377",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.0"
+            "nextflow": "26.04.6"
         }
     }
 }
