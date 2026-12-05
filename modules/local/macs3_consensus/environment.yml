@@ -7,4 +7,5 @@ dependencies:
   - conda-forge::biopython=1.86
   - conda-forge::r-optparse=1.7.1
   - conda-forge::r-upsetr=1.4.0
+  - conda-forge::python=3.14.8
   - bioconda::bedtools=2.31.1

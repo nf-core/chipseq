@@ -92,7 +92,7 @@ the last release have been listed below for reference.
 | bioconductor-complexheatmap | 2.6.2       | 2.26.1      |
 | star                        | 2.6.1d      | 2.7.11b     |
 | python                      | 3.8.3       | 3.12.12     |
-| multiqc                     | 1.25.1      | 1.33        |
+| multiqc                     | 1.25.1      | 1.35        |
 | deeptools                   | 3.5.5       | 3.5.6       |
 | bowtie2                     | 2.5.2       | 2.5.4       |
 | picard                      | 3.2.0       | 3.4.0       |
