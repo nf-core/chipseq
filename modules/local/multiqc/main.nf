@@ -2,9 +2,9 @@ process MULTIQC {
     label 'process_medium'
 
     conda "${moduleDir}/environment.yml"
-    container "${workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container
-        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/34/34e733a9ae16a27e80fe00f863ea1479c96416017f24a907996126283e7ecd4d/data'
-        : 'community.wave.seqera.io/library/multiqc:1.33--ee7739d47738383b'}"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/5c/5c88b64e22a4d3bd3186962f7415a10b23ad52ececbe98301b61f6a1ac5d0fab/data'
+        : 'community.wave.seqera.io/library/multiqc:1.35--bab759a1acd996d7'}"
 
     input:
     path workflow_summary

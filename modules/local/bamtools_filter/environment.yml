@@ -5,4 +5,4 @@ channels:
   - bioconda
 dependencies:
   - bioconda::bamtools=2.5.3
-  - bioconda::samtools=1.23
+  - bioconda::samtools=1.24

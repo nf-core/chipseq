@@ -2,9 +2,9 @@ process MULTIQC_CUSTOM_PEAKS {
     tag "$meta.id"
 
     conda "${moduleDir}/environment.yml"
-    container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container ?
-        'https://depot.galaxyproject.org/singularity/ubuntu:20.04' :
-        'nf-core/ubuntu:20.04' }"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/bb/bb6994cbe3d4507aaca2f7a1d28485950df74ffe401f032395e6a4378eb9c255/data'
+        : 'community.wave.seqera.io/library/sed:4.7--2af80cd00892ec9f'}"
 
     input:
     tuple val(meta), path(peak), path(frip)

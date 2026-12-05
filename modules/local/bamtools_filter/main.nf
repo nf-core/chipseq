@@ -3,9 +3,9 @@ process BAMTOOLS_FILTER {
     label 'process_medium'
 
     conda "${moduleDir}/environment.yml"
-    container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container
-        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/b9/b935ba4da9d5bcaa5b036493218c4d76f4a018751fc6db47f144e88c16128eb5/data'
-        : 'community.wave.seqera.io/library/bamtools_samtools:d0efa2e3de1e3441'}"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/5f/5f5f53055549b64f1d9d85b8767fbf200268874d2d5f0751f193c1ffd254716b/data'
+        : 'community.wave.seqera.io/library/bamtools_samtools:9c4689c52da1bd6d'}"
 
     input:
     tuple val(meta), path(bam), path(bai)

@@ -6,9 +6,9 @@ process MACS3_CONSENSUS {
     label 'process_long'
 
     conda "${moduleDir}/environment.yml"
-    container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container ?
-        'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/4e/4e436f4ee12251d8c31265011461931589fd7c2df00779dc58a8a44222f4bd65/data':
-        'community.wave.seqera.io/library/bedtools_biopython_r-optparse_r-upsetr:fcaaffce306c29ed' }"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/3a/3a7c02701f90bc0778679304bd1d23723a248a73d6f5bea3624cde27d1b7bdb0/data'
+        : 'community.wave.seqera.io/library/biopython_r-optparse_r-upsetr_python_bedtools:5c863b3470436749'}"
 
     input:
     tuple val(meta), path(peaks)
