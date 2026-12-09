@@ -6,8 +6,8 @@ process DESEQ2_QC {
     // This was to avoid the pipeline failing due to package conflicts whilst creating the environment when using -profile conda
     conda "${moduleDir}/environment.yml"
     container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
-        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/7c/7c2c1ebb78eed5b6bddc1238f1eeac9625c1099c75799b29cf50ffe9153d3677/data'
-        : 'community.wave.seqera.io/library/r-base_bioconductor-deseq2_bioconductor-biocparallel_bioconductor-tximport_pruned:262fc8f003e24a76'}"
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/6a/6a142eb4662db054ec9e4d07aa14a6ec9f6d98574913264c53e8be75b293d666/data'
+        : 'community.wave.seqera.io/library/r-base_bioconductor-deseq2_bioconductor-biocparallel_bioconductor-tximport_pruned:5fa8bfe0eb2eda71'}"
 
     input:
     tuple val(meta), path(counts)

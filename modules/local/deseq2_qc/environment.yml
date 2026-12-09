@@ -6,10 +6,11 @@ channels:
 dependencies:
   - conda-forge::r-base =4.0.3
   - bioconda::bioconductor-deseq2 =1.28.0
-  - bioconda::bioconductor-biocparallel
-  - bioconda::bioconductor-tximport
-  - bioconda::bioconductor-complexheatmap
-  - conda-forge::r-optparse
-  - conda-forge::r-ggplot2
-  - conda-forge::r-rcolorbrewer
-  - conda-forge::r-pheatmap
+  - bioconda::bioconductor-biocparallel =1.22.0
+  - bioconda::bioconductor-tximport =1.18.0
+  - bioconda::bioconductor-complexheatmap =2.4.2
+  - bioconda:bioconductor-genomeinfodb =1.24.0
+  - conda-forge::r-optparse =1.7.3
+  - conda-forge::r-ggplot2 =3.3.6
+  - conda-forge::r-rcolorbrewer =1.1_3
+  - conda-forge::r-pheatmap =1.0.12
