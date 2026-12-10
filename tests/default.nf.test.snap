@@ -36,8 +36,8 @@
                     "deeptools": "3.5.6"
                 },
                 "DESEQ2_QC": {
-                    "DESeq2": "1.28.0",
-                    "R": "4.0.3"
+                    "DESeq2": "1.50.2",
+                    "R": "4.5.3"
                 },
                 "FASTQC": {
                     "fastqc": "0.13.0"
@@ -459,6 +459,7 @@
                 "multiqc/broad_peak/multiqc_data/multiqc_fastqc.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_fastqc_fastqc-1.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_featurecounts.yaml",
+                "multiqc/broad_peak/multiqc_data/multiqc_frip_score.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_nsc_coefficient.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_peak_annotation.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_peak_count.yaml",
@@ -552,6 +553,8 @@
                 "multiqc/broad_peak/multiqc_plots/pdf/fastqc_top_overrepresented_sequences_table.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/featureCounts_assignment_plot-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/featureCounts_assignment_plot-pct.pdf",
+                "multiqc/broad_peak/multiqc_plots/pdf/frip_score-cnt.pdf",
+                "multiqc/broad_peak/multiqc_plots/pdf/frip_score-pct.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/nsc_coefficient-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/nsc_coefficient-pct.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/peak_annotation-cnt.pdf",
@@ -635,6 +638,8 @@
                 "multiqc/broad_peak/multiqc_plots/png/fastqc_top_overrepresented_sequences_table.png",
                 "multiqc/broad_peak/multiqc_plots/png/featureCounts_assignment_plot-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/featureCounts_assignment_plot-pct.png",
+                "multiqc/broad_peak/multiqc_plots/png/frip_score-cnt.png",
+                "multiqc/broad_peak/multiqc_plots/png/frip_score-pct.png",
                 "multiqc/broad_peak/multiqc_plots/png/nsc_coefficient-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/nsc_coefficient-pct.png",
                 "multiqc/broad_peak/multiqc_plots/png/peak_annotation-cnt.png",
@@ -718,6 +723,8 @@
                 "multiqc/broad_peak/multiqc_plots/svg/fastqc_top_overrepresented_sequences_table.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/featureCounts_assignment_plot-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/featureCounts_assignment_plot-pct.svg",
+                "multiqc/broad_peak/multiqc_plots/svg/frip_score-cnt.svg",
+                "multiqc/broad_peak/multiqc_plots/svg/frip_score-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/nsc_coefficient-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/nsc_coefficient-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/peak_annotation-cnt.svg",
@@ -837,18 +844,18 @@
                 "SPT5.consensus_peaks.boolean.intersect.txt:md5,226d673c3f7aa84f7b5e09424837a44f",
                 "SPT5.consensus_peaks.boolean.txt:md5,0d244d8d163cb500d4a63d5d65efeb1d",
                 "SPT5.consensus_peaks.saf:md5,c9d5066e8762c26a60826588ebfb5cb3",
-                "R_sessionInfo.log:md5,192fad6b7fe1788825130d302178264c",
+                "R_sessionInfo.log:md5,9613b932f72a1591b75ae5f9d0ec6783",
                 "SPT5_T0_REP1.txt:md5,9c1214be493ac0cd3d74f252e5b64c83",
                 "SPT5_T0_REP2.txt:md5,9308f0c488ce36acdc0cd8582f70a7c9",
                 "SPT5_T15_REP1.txt:md5,3fd9242b7cc2d7fdefbc28c896ce413d",
                 "SPT5_T15_REP2.txt:md5,8747da0db881a6e8a15b79971ece19fc",
-                "SPT5_T0_REP1.FRiP_mqc.tsv:md5,5f207fb49f03b67fd16984e4d1e074b0",
+                "SPT5_T0_REP1.FRiP_mqc.tsv:md5,2716cc752dbb14692a72c7d25ea96523",
                 "SPT5_T0_REP1.peak_count_mqc.tsv:md5,e65fa814da290aa296b58e00a50c9312",
-                "SPT5_T0_REP2.FRiP_mqc.tsv:md5,68800d86f03da70aa5480d399dca349e",
+                "SPT5_T0_REP2.FRiP_mqc.tsv:md5,5d078120aa1b17e372f5de5359230018",
                 "SPT5_T0_REP2.peak_count_mqc.tsv:md5,99895c132942ac3813f9bd36f6e4dde2",
-                "SPT5_T15_REP1.FRiP_mqc.tsv:md5,d46fdcee806a2e61619df9b7ef83b2aa",
+                "SPT5_T15_REP1.FRiP_mqc.tsv:md5,df7d3681bfd13b7eb553c41ee8e0f3cf",
                 "SPT5_T15_REP1.peak_count_mqc.tsv:md5,f8ced44d005a1e3ece1afc15679f0bde",
-                "SPT5_T15_REP2.FRiP_mqc.tsv:md5,03b2dd0508e4afb4cd7208842a4bcb5e",
+                "SPT5_T15_REP2.FRiP_mqc.tsv:md5,4c69023919e61530ec9670f5243c9f69",
                 "SPT5_T15_REP2.peak_count_mqc.tsv:md5,9bd63147b11a3502c709c6cf6a034d89",
                 "SPT5_INPUT_REP1.mLb.clN.sorted.bam.flagstat:md5,f697eae4421b77f0c98467563e12a7aa",
                 "SPT5_INPUT_REP1.mLb.clN.sorted.bam.idxstats:md5,5aa769ef078f2da2c3891d77bf1398a1",
@@ -892,8 +899,9 @@
                 "featureCounts_assignment_plot.yaml:md5,9ebb47589533f668f7b2b4e59d5231c5",
                 "multiqc_citations.yaml:md5,fca5dc7cb20162434c714d26b11161f3",
                 "multiqc_fastqc.yaml:md5,e467e7e9876f0c75189eccc3a0becd8f",
-                "multiqc_fastqc_fastqc-1.yaml:md5,dadd721b5df2ae8c72d18de1545d6f1c",
+                "multiqc_fastqc_fastqc-1.yaml:md5,cd4a85c27c3cf85f1d0612afce793186",
                 "multiqc_featurecounts.yaml:md5,6af47474530327a6254a44f1f833ab1c",
+                "multiqc_frip_score.yaml:md5,a12e53352fb861b27e22fada20d4a352",
                 "multiqc_nsc_coefficient.yaml:md5,2f98bade263dddff526bc627bd956f94",
                 "multiqc_peak_annotation.yaml:md5,af9465db4191ab2a1bc5b0c2edf34448",
                 "multiqc_peak_count.yaml:md5,059422f241221e925b026cbdfbe1625d",
@@ -952,7 +960,7 @@
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-12-10T08:47:23.090421331",
+        "timestamp": "2026-12-10T18:18:47.914585615",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.4"
