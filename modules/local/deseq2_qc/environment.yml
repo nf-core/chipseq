@@ -9,7 +9,8 @@ dependencies:
   - bioconda::bioconductor-biocparallel =1.22.0
   - bioconda::bioconductor-tximport =1.18.0
   - bioconda::bioconductor-complexheatmap =2.4.2
-  - bioconda:bioconductor-genomeinfodb =1.24.0
+  - bioconda::bioconductor-genomeinfodb =1.24.0
+  - bioconda::bioconductor-genomeinfodbdata =1.2.4
   - conda-forge::r-optparse =1.7.3
   - conda-forge::r-ggplot2 =3.3.6
   - conda-forge::r-rcolorbrewer =1.1_3
