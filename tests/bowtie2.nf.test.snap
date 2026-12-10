@@ -8,10 +8,10 @@
                 },
                 "BAMTOOLS_FILTER": {
                     "bamtools": "2.5.3",
-                    "samtools": 1.23
+                    "samtools": 1.24
                 },
                 "BAM_REMOVE_ORPHANS": {
-                    "samtools": 1.23
+                    "samtools": 1.24
                 },
                 "BEDTOOLS_GENOMECOV": {
                     "bedtools": "2.31.1"
@@ -45,7 +45,7 @@
                 },
                 "FRIP_SCORE": {
                     "bedtools": "2.31.1",
-                    "samtools": 1.23
+                    "samtools": 1.24
                 },
                 "GENOME_BLACKLIST_REGIONS": {
                     "bedtools": "2.31.1"
@@ -67,7 +67,7 @@
                 },
                 "MACS3_CONSENSUS": {
                     "R": "4.1.3",
-                    "python": "3.14.0"
+                    "python": "3.14.8"
                 },
                 "MULTIQC_CUSTOM_PEAKS": {
                     "sed": 4.7
@@ -460,7 +460,6 @@
                 "multiqc/broad_peak/multiqc_data/multiqc_fastqc.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_fastqc_fastqc-1.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_featurecounts.yaml",
-                "multiqc/broad_peak/multiqc_data/multiqc_frip_score.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_nsc_coefficient.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_peak_annotation.yaml",
                 "multiqc/broad_peak/multiqc_data/multiqc_peak_count.yaml",
@@ -519,6 +518,7 @@
                 "multiqc/broad_peak/multiqc_data/samtools-idxstats-mapped-reads-plot_Raw_Counts.yaml",
                 "multiqc/broad_peak/multiqc_data/samtools-stats-dp.yaml",
                 "multiqc/broad_peak/multiqc_data/samtools_alignment_plot.yaml",
+                "multiqc/broad_peak/multiqc_data/samtools_insert_size.yaml",
                 "multiqc/broad_peak/multiqc_plots",
                 "multiqc/broad_peak/multiqc_plots/pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/cutadapt_filtered_reads_plot-cnt.pdf",
@@ -553,8 +553,6 @@
                 "multiqc/broad_peak/multiqc_plots/pdf/fastqc_top_overrepresented_sequences_table.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/featureCounts_assignment_plot-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/featureCounts_assignment_plot-pct.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/frip_score-cnt.pdf",
-                "multiqc/broad_peak/multiqc_plots/pdf/frip_score-pct.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/nsc_coefficient-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/nsc_coefficient-pct.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/peak_annotation-cnt.pdf",
@@ -603,6 +601,7 @@
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-stats-dp.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools_alignment_plot-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools_alignment_plot-pct.pdf",
+                "multiqc/broad_peak/multiqc_plots/pdf/samtools_insert_size.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/strand_shift_correlation.pdf",
                 "multiqc/broad_peak/multiqc_plots/png",
                 "multiqc/broad_peak/multiqc_plots/png/cutadapt_filtered_reads_plot-cnt.png",
@@ -637,8 +636,6 @@
                 "multiqc/broad_peak/multiqc_plots/png/fastqc_top_overrepresented_sequences_table.png",
                 "multiqc/broad_peak/multiqc_plots/png/featureCounts_assignment_plot-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/featureCounts_assignment_plot-pct.png",
-                "multiqc/broad_peak/multiqc_plots/png/frip_score-cnt.png",
-                "multiqc/broad_peak/multiqc_plots/png/frip_score-pct.png",
                 "multiqc/broad_peak/multiqc_plots/png/nsc_coefficient-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/nsc_coefficient-pct.png",
                 "multiqc/broad_peak/multiqc_plots/png/peak_annotation-cnt.png",
@@ -687,6 +684,7 @@
                 "multiqc/broad_peak/multiqc_plots/png/samtools-stats-dp.png",
                 "multiqc/broad_peak/multiqc_plots/png/samtools_alignment_plot-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/samtools_alignment_plot-pct.png",
+                "multiqc/broad_peak/multiqc_plots/png/samtools_insert_size.png",
                 "multiqc/broad_peak/multiqc_plots/png/strand_shift_correlation.png",
                 "multiqc/broad_peak/multiqc_plots/svg",
                 "multiqc/broad_peak/multiqc_plots/svg/cutadapt_filtered_reads_plot-cnt.svg",
@@ -721,8 +719,6 @@
                 "multiqc/broad_peak/multiqc_plots/svg/fastqc_top_overrepresented_sequences_table.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/featureCounts_assignment_plot-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/featureCounts_assignment_plot-pct.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/frip_score-cnt.svg",
-                "multiqc/broad_peak/multiqc_plots/svg/frip_score-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/nsc_coefficient-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/nsc_coefficient-pct.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/peak_annotation-cnt.svg",
@@ -771,6 +767,7 @@
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-stats-dp.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools_alignment_plot-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools_alignment_plot-pct.svg",
+                "multiqc/broad_peak/multiqc_plots/svg/samtools_insert_size.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/strand_shift_correlation.svg",
                 "multiqc/broad_peak/multiqc_report.html",
                 "pipeline_info",
@@ -841,18 +838,18 @@
                 "SPT5.consensus_peaks.boolean.intersect.txt:md5,2cd941a25076b0089df06c37717d1733",
                 "SPT5.consensus_peaks.boolean.txt:md5,f001e5dbca28caf0324109b6e5d369ed",
                 "SPT5.consensus_peaks.saf:md5,b79bdb601486014e09bfaabf987c09a1",
-                "R_sessionInfo.log:md5,fb0da0d7ad6994ed66a8e68348b19676",
+                "R_sessionInfo.log:md5,05ceb0dd8045cfcaabd5716cc511b821",
                 "SPT5_T0_REP1.txt:md5,a457c22be619786abc2b425fd466af8b",
                 "SPT5_T0_REP2.txt:md5,888f787325d68de344f5b99ec8ebd49e",
                 "SPT5_T15_REP1.txt:md5,de476d906e71b366b6c70d8952d66514",
                 "SPT5_T15_REP2.txt:md5,24634a0f77cee0c1ece230a8954df34e",
-                "SPT5_T0_REP1.FRiP_mqc.tsv:md5,ab50368d5176e667065713c5fbb3a480",
+                "SPT5_T0_REP1.FRiP_mqc.tsv:md5,dfc9de5a26c73d0bcbb1f9b3c844d4b9",
                 "SPT5_T0_REP1.peak_count_mqc.tsv:md5,bbf1465097ab6c54cedd55e986f16fb0",
-                "SPT5_T0_REP2.FRiP_mqc.tsv:md5,eae3c0c3b130e40c8947c370a435dffd",
+                "SPT5_T0_REP2.FRiP_mqc.tsv:md5,92091c1ecd32577bc0bcede18f8970ca",
                 "SPT5_T0_REP2.peak_count_mqc.tsv:md5,f2f33edc9cdbe6b635328f85a266e4c7",
-                "SPT5_T15_REP1.FRiP_mqc.tsv:md5,1f275bf96e7808fdbf7ebc81ec4ca776",
+                "SPT5_T15_REP1.FRiP_mqc.tsv:md5,bb6671a8cf78bc7b5676efee8f2924c3",
                 "SPT5_T15_REP1.peak_count_mqc.tsv:md5,b26d81220921415cae94ee5e1be459e5",
-                "SPT5_T15_REP2.FRiP_mqc.tsv:md5,4fcabfd43666aff985a4abe4257d2cf4",
+                "SPT5_T15_REP2.FRiP_mqc.tsv:md5,d9047241cc20ac4711bbb72fc9de3221",
                 "SPT5_T15_REP2.peak_count_mqc.tsv:md5,c344e0089dc0455c282bb20647c65ab1",
                 "SPT5_INPUT_REP1.mLb.clN.sorted.bam.flagstat:md5,5789960a9102d6f53433dcdbb9b63940",
                 "SPT5_INPUT_REP1.mLb.clN.sorted.bam.idxstats:md5,20a4ac025979cc12c3e0e6cb0bd9c839",
@@ -896,9 +893,8 @@
                 "featureCounts_assignment_plot.yaml:md5,4da17bf822e2c2645d81610248f44db3",
                 "multiqc_citations.yaml:md5,fca5dc7cb20162434c714d26b11161f3",
                 "multiqc_fastqc.yaml:md5,e467e7e9876f0c75189eccc3a0becd8f",
-                "multiqc_fastqc_fastqc-1.yaml:md5,cd4a85c27c3cf85f1d0612afce793186",
+                "multiqc_fastqc_fastqc-1.yaml:md5,dadd721b5df2ae8c72d18de1545d6f1c",
                 "multiqc_featurecounts.yaml:md5,344706a7a1f373f2710ef124f59284e5",
-                "multiqc_frip_score.yaml:md5,5ba89c150b7a147baa0ab0dcfce1f05d",
                 "multiqc_nsc_coefficient.yaml:md5,67e001b4585b8a393d0249b2e3afb4ae",
                 "multiqc_peak_annotation.yaml:md5,78df87b99cb55116a35f13c5f7c1b681",
                 "multiqc_peak_count.yaml:md5,376125e8c6397578228b72646742beea",
@@ -953,10 +949,11 @@
                 "samtools-idxstats-mapped-reads-plot_Raw_Counts.yaml:md5,8778e6124881596800ecb0fabed676af",
                 "samtools-stats-dp.yaml:md5,37d2f4096a9e99c8680aa09dd2ec8f10",
                 "samtools_alignment_plot.yaml:md5,8f259411704feadcfda2158cebd64830",
+                "samtools_insert_size.yaml:md5,373afbe0c2951ae841fc6b5ce372cb21",
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-12-03T19:42:23.436311887",
+        "timestamp": "2026-12-10T08:10:48.449875538",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.4"
@@ -966,10 +963,10 @@
         "content": [
             20
         ],
-        "timestamp": "2026-12-02T23:40:35.958377",
+        "timestamp": "2026-12-10T08:13:36.912765116",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "25.10.4"
         }
     }
 }
