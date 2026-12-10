@@ -25,7 +25,7 @@ environments:
       - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-genefilter-1.70.0-r40hc6cf775_0.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-geneplotter-1.66.0-r40_0.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-genomeinfodb-1.24.0-r40_0.tar.bz2
-      - conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-genomeinfodbdata-1.2.4-r40hdfd78af_2.tar.bz2
+      - conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-genomeinfodbdata-1.2.3-r40_0.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-genomicranges-1.40.0-r40h037d062_0.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-iranges-2.22.1-r40h037d062_0.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-s4vectors-0.26.0-r40h037d062_0.tar.bz2
@@ -421,15 +421,15 @@ packages:
   license: Artistic-2.0
   size: 4238111
   timestamp: 1589086656957
-- conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-genomeinfodbdata-1.2.4-r40hdfd78af_2.tar.bz2
-  sha256: 49c632b4d7b496af1a43af140fe5f3c8afc14ead3c79de672edf08ca15c422ff
-  md5: 75813c9c5f2d42c879a1e966586e6712
+- conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-genomeinfodbdata-1.2.3-r40_0.tar.bz2
+  sha256: 88c2de37231bf127f9674250eead306be6f2a5fd8bf8bf067bd3e80d0ccd6300
+  md5: 4305c083beed00e8149b9fd3b3550d9a
   depends:
   - curl
   - r-base >=4.0,<4.1.0a0
   license: Artistic-2.0
-  size: 7406
-  timestamp: 1617547822033
+  size: 7001
+  timestamp: 1589008107791
 - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-genomicranges-1.40.0-r40h037d062_0.tar.bz2
   sha256: 181b11938e7e640b373c6f501ef2ffa64d9b55b60c6916c70a9c8dda45a0be87
   md5: df711c5b9ae74f5a49f4fcd59638a936
