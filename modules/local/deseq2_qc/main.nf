@@ -5,9 +5,9 @@ process DESEQ2_QC {
     // (Bio)conda packages have intentionally not been pinned to a specific version
     // This was to avoid the pipeline failing due to package conflicts whilst creating the environment when using -profile conda
     conda "${moduleDir}/environment.yml"
-    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
-        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/a3/a363235b348eb07c13cae5cfe61f58f9710284dc8bb31d800cb9e18fef17c6ed/data'
-        : 'community.wave.seqera.io/library/r-base_bioconductor-deseq2_bioconductor-biocparallel_bioconductor-tximport_pruned:1a0123392525f0a7'}"
+    container "${ workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+?         'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/d6/d6b3ce283c038813900eb5fecce906d8814394ea11bafbf48e14d2de177fb2db/data'
+:         'community.wave.seqera.io/library/r-base_bioconductor-deseq2_bioconductor-biocparallel_r-optparse_pruned:3cf7a3e23a784572' }"
 
     input:
     tuple val(meta), path(counts)
