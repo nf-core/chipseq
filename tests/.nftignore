@@ -95,3 +95,8 @@ fastqc/*_fastqc.{html,zip}
 # IGV session files contain absolute paths and timestamps
 **/igv_files.txt
 **/igv_session.xml
+
+
+# === R SESSION FILES ===
+# Change with the imange or conda environment
+**/deseq2/R_sessionInfo.log
