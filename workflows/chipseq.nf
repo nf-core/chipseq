@@ -147,7 +147,8 @@ workflow CHIPSEQ {
         false,
         params.skip_trimming,
         0,
-        10000
+        10000,
+        false
     )
 
     //
