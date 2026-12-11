@@ -54,6 +54,8 @@ Thank you to everyone else that has contributed by reporting bugs, enhancements 
   increased nf-test selfhosted runners volume to 60gb
 - [[PR #547](https://github.com/nf-core/chipseq/pull/547)] - Updated pipeline template to [nf-core/tools 4.2.2](https://github.com/nf-core/tools/releases/tag/4.2.2)
 - [[PR #548](https://github.com/nf-core/chipseq/pull/548)] - Clarify the MACS3 genome size warning/error messages and document `--macs_gsize` and `--read_length` in the usage docs.
+- [[PR #556](https://github.com/nf-core/chipseq/pull/556)] - Multiple fixes prior the release, including migrating local
+  process containers to wave and creation of conda-lock files.
 
 ### Parameters
 
@@ -99,6 +101,7 @@ the last release have been listed below for reference.
 | samtools                    | 1.23.1      | 1.24        |
 | bwa                         | 0.7.18      | 0.7.19      |
 | chromap                     | 0.2.6       | 0.3.2       |
+| deseq2                      | 1.28.0      | 1.50.2      |
 |                             |             |             |
 
 ## [[2.1.0](https://github.com/nf-core/chipseq/releases/tag/2.1.0)] - 2024-10-07
