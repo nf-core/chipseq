@@ -737,7 +737,6 @@
                 "SPT5.consensus_peaks.boolean.intersect.txt:md5,7116f13c4c424ada6c835332dc3f2c2a",
                 "SPT5.consensus_peaks.boolean.txt:md5,286afd8100d04bcc4ba1dbbb29860379",
                 "SPT5.consensus_peaks.saf:md5,cddc94704ec90a98277b8b3806f2d430",
-                "R_sessionInfo.log:md5,9613b932f72a1591b75ae5f9d0ec6783",
                 "SPT5_T0_REP1.txt:md5,d7b5bac4252723ebfb8787f5a98b18c4",
                 "SPT5_T0_REP2.txt:md5,0d932c00e2d41c4207a1bab45ae56783",
                 "SPT5_T15_REP1.txt:md5,3be69b511ebea43ed5ebf6e9a6db0eb9",
@@ -838,7 +837,7 @@
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-12-10T18:46:52.259801331",
+        "timestamp": "2026-12-11T20:34:59.106264384",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.4"
@@ -846,12 +845,12 @@
     },
     "skip_trimming with stub": {
         "content": [
-            190
+            100
         ],
-        "timestamp": "2026-12-01T23:48:06.916573",
+        "timestamp": "2026-12-11T21:22:00.79316448",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "25.10.4"
         }
     }
 }

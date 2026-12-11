@@ -63,7 +63,7 @@
                     },
                     "fastqc": {
                         "branch": "master",
-                        "git_sha": "18eb358065b06f2d3419e37383b002fe7db3da02",
+                        "git_sha": "e53065dc88b45d4764d0149f32d76e6270e1c9d6",
                         "installed_by": ["fastq_fastqc_umitools_trimgalore", "modules"]
                     },
                     "gffread": {
@@ -181,7 +181,7 @@
                     },
                     "trimgalore": {
                         "branch": "master",
-                        "git_sha": "eed5d14302a6c9070dcc25feeab707a27a4b3254",
+                        "git_sha": "fbd78cb837a4c0aa00fb3b805876d0c8127600d6",
                         "installed_by": ["fastq_fastqc_umitools_trimgalore", "modules"]
                     },
                     "ucsc/bedgraphtobigwig": {
@@ -191,7 +191,7 @@
                     },
                     "umitools/extract": {
                         "branch": "master",
-                        "git_sha": "bd6d730b3f32742f402189113ba9480006a3350f",
+                        "git_sha": "43a9d16006890c6c6eb91afedd70a5441319cf2e",
                         "installed_by": ["fastq_fastqc_umitools_trimgalore"]
                     },
                     "untar": {
@@ -235,7 +235,7 @@
                     },
                     "fastq_fastqc_umitools_trimgalore": {
                         "branch": "master",
-                        "git_sha": "8f2ec534d0418bf724cfd5f053176a9c500fae78",
+                        "git_sha": "fbd78cb837a4c0aa00fb3b805876d0c8127600d6",
                         "installed_by": ["subworkflows"]
                     },
                     "utils_nextflow_pipeline": {
