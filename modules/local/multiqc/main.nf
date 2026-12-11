@@ -15,6 +15,7 @@ process MULTIQC {
     path "fastqc/*"
     path "trimgalore/fastqc/*"
     path "trimgalore/*"
+    path "trimgalore/*"
 
     path "alignment/library/*"
     path "alignment/library/*"
