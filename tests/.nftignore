@@ -44,6 +44,7 @@ fastqc/*_fastqc.{html,zip}
 
 # Trimming reports
 **/*_trimming_report.txt
+**/*_trimming_report.json
 
 # Generic outputs
 **/*.out
