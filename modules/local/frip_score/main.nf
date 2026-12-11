@@ -3,9 +3,9 @@ process FRIP_SCORE {
     label 'process_medium'
 
     conda "${moduleDir}/environment.yml"
-    container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container ?
-        'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/92/92ad9212aec8a409dba3ed5468c74d59c93f4eb30a663379f8b405e24fbbf97f/data':
-        'community.wave.seqera.io/library/bedtools_samtools:163d535533d93abd' }"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/ff/ffee6580df6344fd79637fdb83d4f4a7cba4e0d7abc3976137317ff30736764b/data'
+        : 'community.wave.seqera.io/library/bedtools_samtools:8668eb1f49861b9f'}"
 
     input:
     tuple val(meta), path(bam), path(peak)

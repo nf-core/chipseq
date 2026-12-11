@@ -5,4 +5,4 @@ channels:
   - bioconda
 dependencies:
   - bioconda::pysam=0.23.3
-  - bioconda::samtools=1.23
+  - bioconda::samtools=1.24

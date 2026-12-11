@@ -4,9 +4,9 @@ process STAR_GENOMEGENERATE {
 
     // Note: 2.7X indices incompatible with AWS iGenomes.
     conda "${moduleDir}/environment.yml"
-    container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container ?
-        'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/52/52097ce908b427400215cbcfbf143810dc2e901b043cc153ea1d4ef5b2b025e9/data' :
-        'community.wave.seqera.io/library/samtools_star_gawk:da63acc62f0ad3b8' }"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/b3/b3febb06309b9ad982a33abccab3a75fb1aa22600cbf524c7e7eb55e0cdcfc1c/data'
+        : 'community.wave.seqera.io/library/star_samtools_gawk:c77d14c5348485d5'}"
 
     input:
     path fasta

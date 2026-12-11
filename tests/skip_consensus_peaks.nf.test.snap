@@ -3,10 +3,10 @@
         "content": [
             20
         ],
-        "timestamp": "2026-12-01T23:24:30.023609",
+        "timestamp": "2026-12-10T09:04:26.225911908",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "25.10.4"
         }
     },
     "skip_consensus_peaks": {
@@ -15,10 +15,10 @@
             {
                 "BAMTOOLS_FILTER": {
                     "bamtools": "2.5.3",
-                    "samtools": 1.23
+                    "samtools": 1.24
                 },
                 "BAM_REMOVE_ORPHANS": {
-                    "samtools": 1.23
+                    "samtools": 1.24
                 },
                 "BEDTOOLS_GENOMECOV": {
                     "bedtools": "2.31.1"
@@ -47,7 +47,7 @@
                 },
                 "FRIP_SCORE": {
                     "bedtools": "2.31.1",
-                    "samtools": 1.23
+                    "samtools": 1.24
                 },
                 "GENOME_BLACKLIST_REGIONS": {
                     "bedtools": "2.31.1"
@@ -483,6 +483,7 @@
                 "multiqc/broad_peak/multiqc_data/samtools-idxstats-mapped-reads-plot_Raw_Counts.yaml",
                 "multiqc/broad_peak/multiqc_data/samtools-stats-dp.yaml",
                 "multiqc/broad_peak/multiqc_data/samtools_alignment_plot.yaml",
+                "multiqc/broad_peak/multiqc_data/samtools_insert_size.yaml",
                 "multiqc/broad_peak/multiqc_plots",
                 "multiqc/broad_peak/multiqc_plots/pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/cutadapt_filtered_reads_plot-cnt.pdf",
@@ -563,6 +564,7 @@
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools-stats-dp.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools_alignment_plot-cnt.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/samtools_alignment_plot-pct.pdf",
+                "multiqc/broad_peak/multiqc_plots/pdf/samtools_insert_size.pdf",
                 "multiqc/broad_peak/multiqc_plots/pdf/strand_shift_correlation.pdf",
                 "multiqc/broad_peak/multiqc_plots/png",
                 "multiqc/broad_peak/multiqc_plots/png/cutadapt_filtered_reads_plot-cnt.png",
@@ -643,6 +645,7 @@
                 "multiqc/broad_peak/multiqc_plots/png/samtools-stats-dp.png",
                 "multiqc/broad_peak/multiqc_plots/png/samtools_alignment_plot-cnt.png",
                 "multiqc/broad_peak/multiqc_plots/png/samtools_alignment_plot-pct.png",
+                "multiqc/broad_peak/multiqc_plots/png/samtools_insert_size.png",
                 "multiqc/broad_peak/multiqc_plots/png/strand_shift_correlation.png",
                 "multiqc/broad_peak/multiqc_plots/svg",
                 "multiqc/broad_peak/multiqc_plots/svg/cutadapt_filtered_reads_plot-cnt.svg",
@@ -723,6 +726,7 @@
                 "multiqc/broad_peak/multiqc_plots/svg/samtools-stats-dp.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools_alignment_plot-cnt.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/samtools_alignment_plot-pct.svg",
+                "multiqc/broad_peak/multiqc_plots/svg/samtools_insert_size.svg",
                 "multiqc/broad_peak/multiqc_plots/svg/strand_shift_correlation.svg",
                 "multiqc/broad_peak/multiqc_report.html",
                 "pipeline_info",
@@ -893,10 +897,11 @@
                 "samtools-idxstats-mapped-reads-plot_Raw_Counts.yaml:md5,4d58d9f278bd63548788dd0b9edff741",
                 "samtools-stats-dp.yaml:md5,ba5ad95c00d0bcef0d7aa32f941a813d",
                 "samtools_alignment_plot.yaml:md5,c1b5b60c3c83928275df7f720c5b1697",
+                "samtools_insert_size.yaml:md5,f241322bd47867de3f173dd34bbd9112",
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-12-03T20:28:54.389024487",
+        "timestamp": "2026-12-10T18:32:41.500598775",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.4"

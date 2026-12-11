@@ -6,9 +6,9 @@ process BAM_REMOVE_ORPHANS {
     label 'process_medium'
 
     conda "${moduleDir}/environment.yml"
-    container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container
-        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/87/87b06acf94e50ddd0d4ce705952ecb496a81b6665f7971cd7492f270d921cb6c/data'
-        : 'community.wave.seqera.io/library/pysam_samtools:b9e3a5f6b6caee59'}"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/06/064f42ffeee7ab35a235216e98b85a272beeb16e79db589a22f4353eb2c547fc/data'
+        : 'community.wave.seqera.io/library/pysam_samtools:18ef8096f309cfe9'}"
 
     input:
     tuple val(meta), path(bam)

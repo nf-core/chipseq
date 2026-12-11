@@ -3,6 +3,7 @@ lint:
     - .gitignore
     - assets/nf-core-chipseq_logo_light.png
     - docs/images/nf-core-chipseq_logo_dark.png
+  included_configs: false
   nextflow_config:
     - config_defaults:
         - params.bamtools_filter_se_config
