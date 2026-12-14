@@ -845,12 +845,12 @@
     },
     "skip_trimming with stub": {
         "content": [
-            100
+            190
         ],
-        "timestamp": "2026-12-11T21:22:00.79316448",
+        "timestamp": "2026-12-14T13:29:28.069837119",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "25.10.4"
+            "nextflow": "26.10.6"
         }
     }
 }
