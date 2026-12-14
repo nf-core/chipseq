@@ -6,3 +6,9 @@ results/
 testing/
 testing*
 *.pyc
+null/
+
+.nf-test*
+.lineage/
+.nf-test/
+.nf-test.log

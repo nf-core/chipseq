@@ -1,12 +1,21 @@
-repository_type: pipeline
-nf_core_version: "2.14.1"
 lint:
+  files_unchanged:
+    - .gitignore
+    - assets/nf-core-chipseq_logo_light.png
+    - docs/images/nf-core-chipseq_logo_dark.png
+  included_configs: false
   nextflow_config:
     - config_defaults:
         - params.bamtools_filter_se_config
         - params.bamtools_filter_pe_config
-  files_exist:
-    - .github/workflows/linting_comment.yml
-  files_unchanged:
-    - .github/workflows/branch.yml
-    - .github/workflows/linting.yml
+nf_core_version: 4.2.2
+repository_type: pipeline
+template:
+  author: Espinosa-Carrasco J, Patel H, Wang C, Ewels P
+  description: ChIP-seq peak-calling and differential analysis pipeline.
+  force: false
+  is_nfcore: true
+  name: chipseq
+  org: nf-core
+  outdir: .
+  version: 2.2.0
