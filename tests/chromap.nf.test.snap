@@ -18,7 +18,7 @@
                 },
                 "CHROMAP_CHROMAP": {
                     "chromap": "0.3.2-r518",
-                    "samtools": 1.24
+                    "samtools": 1.25
                 },
                 "CHROMAP_INDEX": {
                     "chromap": "0.3.2-r518"
@@ -984,7 +984,7 @@
                 "samplesheet.valid.csv:md5,276425084544b3baf533e2f17207a384"
             ]
         ],
-        "timestamp": "2026-12-11T19:59:37.564406435",
+        "timestamp": "2026-12-14T16:42:27.489704336",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.4"
